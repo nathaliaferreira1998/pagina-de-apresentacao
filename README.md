@@ -1,2 +1,2 @@
-# p-gina-de-apresenta-o
+# pagina-de-apresentacao
 Página para apresentar minhas experiências profissionais.
